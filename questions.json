@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Which of these is a simple sentence?",
+    "options": ["The cat slept on the mat, and the dog barked.", "The sun shines brightly.", "Although it rained, we played outside."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Which sentence is compound?",
+    "options": ["The sky turned dark, and thunder rumbled.", "A rainbow appeared after the rain.", "The little girl skipped happily."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Which sentence is complex?",
+    "options": ["I wore a coat because it was cold.", "The clock ticked, and the mouse ran.", "She danced and sang."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Choose the simple sentence:",
+    "options": ["She ate an apple, but her brother ate a banana.", "Birds sing in the morning.", "When the bell rang, the children ran outside."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Identify the compound sentence:",
+    "options": ["We baked cookies because it was a holiday.", "The flowers bloomed in spring.", "Tom read a book, but Lily drew a picture."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Choose the complex sentence:",
+    "options": ["If you practise, you will improve.", "The moon glowed, and stars twinkled.", "Elephants are large animals."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Which is a compound sentence?",
+    "options": ["The train arrived late, so we missed the show.", "While I slept, the phone rang.", "The rabbit hopped away."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Which is a complex sentence?",
+    "options": ["Lions roar loudly.", "The cake was sweet, but the tea was bitter.", "Although it was noisy, she finished her work."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Which sentence is compound?",
+    "options": ["The baby slept peacefully.", "We went to the park, and we had a picnic.", "When the sun sets, the stars appear."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Identify the simple sentence:",
+    "options": ["Although I was tired, I finished my homework.", "The ice cream melted quickly.", "She ran fast, but she came second."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Which type of sentence is this? <br>\"The dog barked, and the cat hissed.\"",
+    "options": ["Simple", "Compound", "Complex"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "\"After the game ended, we ate pizza.\"",
+    "options": ["Simple", "Compound", "Complex"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Which sentence is simple?",
+    "options": ["The wind blew, and leaves fell.", "When the bell rings, line up.", "Butterflies flutter gently beside Lily."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Which type of sentence is this? <br>\"After we finish eating, we'll play outside.\"",
+    "options": ["Simple", "Compound", "Complex"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Identify the sentence type: <br>\"The birds sang sweetly, and the sun rose brightly.\"",
+    "options": ["Simple", "Compound", "Complex"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q16",
+    "question": "Fill in the blank: <br>__________ you finish your work, you can play outside.",
+    "options": ["When", "And", "But"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17",
+    "question": "Fill in the blank:<br> I woke up early __________ I could see the sunrise.",
+    "options": ["when", "because", "so"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q18",
+    "question": "Fill in the blank:<br> She laughed __________ the joke was funny.",
+    "options": ["because", "and", "but"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q19",
+    "question": "Fill in the blank:<br> __________ the cake was delicious, we ate it all.",
+    "options": ["While", "Because", "But"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20",
+    "question": "Fill in the blank:<br> __________ you help me, I will finish faster.",
+    "options": ["If", "While", "But"],
+    "correct": 0
+  }
+]
